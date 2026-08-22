@@ -93,17 +93,6 @@ Digital electronics and ESP32-based security system.
 Exploring **Robotics + Embedded Systems + Computer Vision** for underwater biofouling detection and cleaning.
 
 ---
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sirranjeevi&show_icons=true&theme=transparent" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sirranjeevi&theme=transparent" alt="GitHub Streak" />
-</p>
-
 ## 🌐 Connect With Me
 
 <p>
