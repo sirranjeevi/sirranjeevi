@@ -1,117 +1,46 @@
-# Hi 👋, I'm Sirranjeevi R
+# Hi, I'm Sirranjeevi 👋
 
-### ECE Student | Python Developer | Embedded Systems & AI Enthusiast
+Third-year Electronics and Communication Engineering student at Coimbatore Institute of Technology, with hands-on experience in embedded systems, IoT, and robotics. I build reliable software that connects hardware and data.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=650&lines=Python+Developer;Embedded+Systems+Enthusiast;AI+%7C+Computer+Vision+%7C+IoT;Building+Hardware+%2B+Software+Solutions" />
-</p>
+## 🔭 Currently working on
 
----
+- **ML-Assisted System Performance Diagnostics Platform**: logs CPU, memory, disk, and network telemetry to SQLite, with REST API access, threshold alerts, and anomaly detection (Isolation Forest) plus a workload classifier (Random Forest).
 
-## 👨‍💻 About Me
+## 🛠️ Projects
 
-* 🎓 ECE Student at **Coimbatore Institute of Technology**
-* 🐍 Interested in **Python, DSA, AI and Computer Vision**
-* 🔌 Exploring **Embedded Systems, ESP32, Arduino and IoT**
-* 👁️ Working with **YOLOv8 and OpenCV**
-* 🌐 Also exploring **Full-Stack Development**
+**IoT-Based Indoor Mapping, Inspection and Remote Monitoring Robot** (Sep 2026 – Oct 2026)
+- ESP32 firmware (C/C++) for a 4WD robot that sweeps an ultrasonic sensor on a servo, builds a 2D obstacle map, and steers around obstacles in real time.
+- Remote monitoring pipeline streaming sensor data to Firebase Realtime Database and ESP32-CAM video to a web dashboard.
+- Tech: ESP32, Embedded C/C++, HC-SR04, SG90 Servo, ESP32-CAM, Firebase
 
----
+## 💼 Experience
 
-## 🧠 LeetCode
+**Embedded Systems & IoT Trainee (In-Plant Training)**, TechUc Automation, Coimbatore (May 2026 – Jun 2026)
+- Developed ESP32 firmware in Embedded C using GPIO, 12-bit ADC, PWM, and I2C to read sensors, show live status on a 16×2 LCD, and stream data to ThingSpeak for remote monitoring.
+- Studied firmware fundamentals: compilation toolchain, C memory layout, and UART, I2C, and SPI communication.
 
-<p align="center">
-  <a href="https://leetcode.com/u/SIRRANJEEVI/">
-    <img src="https://img.shields.io/badge/LeetCode-327%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
+## 🧰 Skills
 
-| 🟢 Easy | 🟡 Medium | 🔴 Hard |
-| :-----: | :-------: | :-----: |
-| **228** |   **94**  |  **5**  |
+- **Languages:** C, Python, MySQL
+- **Core concepts:** Data Structures & Algorithms, Operating Systems, Database Management Systems
+- **Tools:** VS Code, Git/GitHub, Linux, Arduino IDE
 
-**Practicing:** `Arrays` • `Strings` • `Binary Search` • `Two Pointers` • `Linked Lists` • `Graphs` • `Dynamic Programming`
+## 🏆 Achievements & Certifications
 
----
+- Lalithakumar Memorial Award in Physics
+- Cloud Computing, NPTEL (IIT Kharagpur), 97% (Jul – Oct 2026)
+- Shortlisted for the final round, Hackspora 2.0, National Level 24-Hour Hackathon (Sep 2026)
+- Participated in Spark X Paper Presentation and Electroforge, Texperia 2026, SNS College of Technology (Mar 2026)
+- Participated in ElevateX, Department-Level Hackathon, Coimbatore Institute of Technology (Oct 2026)
 
-## 🛠️ Tech Stack
+## 🌱 Involvement
 
-### 💻 Programming Languages
+- Active NSS Volunteer
+- Volunteer for Nexera, a national-level hackathon
+- Team leader for hackathon submissions under the team name **INNOTECH**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js" />
-</p>
+## 📫 Connect with me
 
-### 🤖 AI & Computer Vision
-
-<p>
-  <img src="https://skillicons.dev/icons?i=opencv,tensorflow" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" />
-  <img src="https://img.shields.io/badge/Computer%20Vision-FF6F00?style=for-the-badge&logo=opencv&logoColor=white" />
-</p>
-
-### 🔌 Embedded Systems & IoT
-
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino" />
-  <img src="https://img.shields.io/badge/ESP32-00979D?style=for-the-badge&logo=espressif&logoColor=white" />
-</p>
-
-**Also exploring:** Sensors • Proteus • Keil µVision • ARM • 8051
-
-### 🌐 Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,fastapi,flask,firebase,mysql,git,github,vscode" />
-</p>
-
----
-
-## 🚀 Projects
-
-### 🚦 AI Smart Traffic Management
-
-Vehicle detection and dynamic traffic signal timing using **YOLOv8 + OpenCV**.
-
-### 🏨 StayCoimbatore
-
-A room and accommodation booking platform focused on **Coimbatore**.
-
-### 🌱 IoT Monitoring System
-
-ESP32-based system for monitoring sensor and environmental data.
-
-### 🔐 Digital Door Lock
-
-Digital electronics and ESP32-based security system.
-
-### 🤿 Underwater Cleaning Robot
-
-Exploring **Robotics + Embedded Systems + Computer Vision** for underwater biofouling detection and cleaning.
-
----
-## 🌐 Connect With Me
-
-<p>
-  <a href="https://github.com/sirranjeevi/">
-    <img src="https://skillicons.dev/icons?i=github" height="45" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/sirranjeevi-r-086a70303/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
-  </a>
-
-  <a href="https://leetcode.com/u/SIRRANJEEVI/">
-    <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="45" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <b>⚡ Building at the intersection of Electronics, Software and AI.</b>
-</p>
-
+- LinkedIn: [linkedin.com/in/sirranjeevi-r-086a70303](https://www.linkedin.com/in/sirranjeevi-r-086a70303/)
+- LeetCode: [leetcode.com/u/SIRRANJEEVI](https://leetcode.com/u/SIRRANJEEVI/)
+- Email: ravisirranjeevi@gmail.com
